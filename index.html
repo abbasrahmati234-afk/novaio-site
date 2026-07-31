@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#f5f5f7" />
+  <meta name="description" content="NOVAIO، فروشگاه مدرن نرم‌افزارهای ویندوزی" />
+  <title>NOVAIO | فروشگاه نرم‌افزارهای ویندوزی</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="assets/novaio-logo.svg" type="image/svg+xml" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav">
+      <a class="brand" href="#top">
+        <span class="logo-slot"></span>
+        <span class="brand-name">نوایو<small>NOVAIO SOFTWARE</small></span>
+      </a>
+      <nav class="nav-links">
+        <a href="#products">نرم‌افزارها</a>
+        <a href="#featured">ویژگی‌ها</a>
+        <a href="#how">روش خرید</a>
+        <a href="#support">پشتیبانی</a>
+        <a href="dashboard.html">پنل کاربری</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" data-search-open aria-label="جستجو">
+          <svg width="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+        </button>
+        <button class="icon-btn" data-cart-open aria-label="سبد خرید">
+          <svg width="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 7h12l-1 12H7L6 7Z"/><path d="M9 7V5a3 3 0 0 1 6 0v2"/></svg>
+          <span class="cart-count">۰</span>
+        </button>
+        <button class="primary-btn" data-login-open>ورود به حساب</button>
+        <button class="icon-btn menu-btn" data-search-open aria-label="منو">
+          <svg width="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="hero-badge"><i></i> دانلود فوری و لایسنس معتبر</span>
+          <h1>نرم‌افزار حرفه‌ای.<br><span>تجربه‌ای ساده.</span></h1>
+          <p>فروشگاهی مدرن برای انتخاب، خرید و دانلود نرم‌افزارهای کاربردی ویندوز؛ با فعال‌سازی سریع، پشتیبانی واقعی و طراحی شفاف.</p>
+          <div class="hero-actions">
+            <a class="primary-btn" href="#products">مشاهده نرم‌افزارها</a>
+            <button class="secondary-btn" data-details="1">معرفی محصول ویژه</button>
+          </div>
+          <div class="hero-meta">
+            <span>✓ پرداخت امن</span><span>✓ تحویل آنی</span><span>✓ ضمانت نصب</span>
+          </div>
+        </div>
+        <div class="device-stage">
+          <div class="glow"></div>
+          <div class="laptop">
+            <div class="laptop-screen"><div class="screen-inner">
+              <div class="mock-sidebar"><div class="mock-logo"></div><div class="mock-nav active"></div><div class="mock-nav"></div><div class="mock-nav"></div><div class="mock-nav"></div><div class="mock-nav"></div></div>
+              <div class="mock-main"><div class="mock-heading"></div><div class="mock-chart"></div><div class="mock-cards"><div class="mock-card"></div><div class="mock-card"></div><div class="mock-card"></div></div></div>
+            </div></div>
+            <div class="laptop-base"></div>
+          </div>
+          <div class="floating-card one"><div class="float-title">فعال‌سازی موفق</div><div class="float-sub">لایسنس شما آماده استفاده است</div></div>
+          <div class="floating-card two"><div class="float-title">NOVAIO Secure</div><div class="float-sub">دانلود مستقیم و محافظت‌شده</div></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="trust-strip"><div class="container trust-grid">
+      <div class="trust-item"><span class="trust-icon">⚡</span> تحویل آنی محصول</div>
+      <div class="trust-item"><span class="trust-icon">🛡</span> لایسنس معتبر</div>
+      <div class="trust-item"><span class="trust-icon">↻</span> به‌روزرسانی منظم</div>
+      <div class="trust-item"><span class="trust-icon">◉</span> پشتیبانی نصب</div>
+    </div></div>
+
+    <section class="section" id="products">
+      <div class="container">
+        <div class="section-head">
+          <div><p class="section-kicker">فروشگاه نوایو</p><h2 class="section-title">نرم‌افزار مناسب کار شما.</h2><p class="section-subtitle">محصولات فارسی و کاربردی برای مدیریت فروشگاه، امور مالی و ابزارهای ضروری ویندوز.</p></div>
+          <div class="filters">
+            <button class="filter-btn active" data-filter="all">همه</button>
+            <button class="filter-btn" data-filter="accounting">حسابداری</button>
+            <button class="filter-btn" data-filter="business">کسب‌وکار</button>
+            <button class="filter-btn" data-filter="finance">مالی</button>
+            <button class="filter-btn" data-filter="tools">ابزارها</button>
+          </div>
+        </div>
+        <div class="products-grid" id="productsGrid"></div>
+      </div>
+    </section>
+
+    <section class="section compact" id="featured">
+      <div class="container">
+        <div class="feature-band">
+          <div class="feature-copy">
+            <p class="section-kicker" style="color:#a99fff">محصول ویژه</p>
+            <h2>ایران همراه Pro.<br>همه‌چیز، یکجا.</h2>
+            <p>نسخه کامل نرم‌افزار حسابداری و مدیریت فروشگاه موبایل با انبار، فروش، خرید، اقساط، چک، قرارداد و فاکتور اختصاصی.</p>
+            <div class="feature-list"><span><i>✓</i> مدیریت IMEI و پارت‌نامبر</span><span><i>✓</i> فروش نقد و اقساط</span><span><i>✓</i> هشدار سررسید</span><span><i>✓</i> فاکتور با لوگوی اختصاصی</span></div>
+            <button class="secondary-btn" data-details="1">مشاهده جزئیات و قیمت</button>
+          </div>
+          <div class="dashboard-preview"><div class="dashboard-screen">
+            <div class="dash-top"><div class="dash-title"></div><div class="dash-avatar"></div></div>
+            <div class="dash-stats"><div class="dash-stat"><b>۳۲۸</b><small>کالای موجود</small></div><div class="dash-stat"><b>۱۲.۸م</b><small>فروش امروز</small></div><div class="dash-stat"><b>۱۴</b><small>سررسید نزدیک</small></div></div>
+            <div class="dash-table"><div class="dash-row"><b>محصول</b><b>وضعیت</b><b>مبلغ</b></div><div class="dash-row"><span>iPhone 16 Pro</span><span>فروخته شد</span><span>۸۹,۰۰۰,۰۰۰</span></div><div class="dash-row"><span>Galaxy S25</span><span>موجود</span><span>۶۸,۵۰۰,۰۰۰</span></div><div class="dash-row"><span>Redmi Note 14</span><span>رزرو</span><span>۱۹,۸۰۰,۰۰۰</span></div></div>
+          </div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head"><div><p class="section-kicker">چرا نوایو؟</p><h2 class="section-title">خرید نرم‌افزار، بدون دردسر.</h2></div></div>
+        <div class="benefits-grid">
+          <article class="benefit-card"><div class="benefit-icon">⌁</div><h3>طراحی مدرن</h3><p>رابط کاربری تمیز، فارسی و قابل فهم برای استفاده روزمره کاربران.</p></article>
+          <article class="benefit-card"><div class="benefit-icon">⚡</div><h3>تحویل خودکار</h3><p>پس از پرداخت، لینک دانلود و کد فعال‌سازی فوراً در پنل قرار می‌گیرد.</p></article>
+          <article class="benefit-card"><div class="benefit-icon">◈</div><h3>امن و قابل اعتماد</h3><p>فایل‌های بررسی‌شده، اتصال امن و نگهداری سوابق خرید در حساب کاربری.</p></article>
+          <article class="benefit-card"><div class="benefit-icon">◎</div><h3>پشتیبانی واقعی</h3><p>راهنمای نصب، پاسخ‌گویی تیکتی و امکان اتصال ریموت برای حل مشکل.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section compact" id="how">
+      <div class="container">
+        <div class="section-head"><div><p class="section-kicker">سه قدم ساده</p><h2 class="section-title">انتخاب کن. بخر. اجرا کن.</h2></div></div>
+        <div class="steps">
+          <article class="step"><h3>نرم‌افزار را انتخاب کنید</h3><p>مشخصات، تصاویر، امکانات و سیستم موردنیاز هر محصول را مقایسه کنید.</p></article>
+          <article class="step"><h3>پرداخت امن انجام دهید</h3><p>سفارش در حساب کاربری ثبت می‌شود و فاکتور خرید در دسترس خواهد بود.</p></article>
+          <article class="step"><h3>دانلود و فعال‌سازی</h3><p>فایل نصب و کد لایسنس را دریافت کنید و با راهنمای مرحله‌ای پیش بروید.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container testimonials">
+        <article class="quote-main"><blockquote>«هم ظاهر سایت حرفه‌ایه، هم بعد از خرید همه‌چیز واضح بود؛ فایل، لایسنس و راهنمای نصب را یکجا تحویل گرفتم.»</blockquote><div class="quote-author"><div class="avatar">م</div><div><strong>مهدی آذری</strong><div style="opacity:.75;font-size:12px;margin-top:4px">مدیر فروشگاه موبایل</div></div></div></article>
+        <div class="quote-side"><article class="metric-card"><strong>۴.۹/۵</strong><span>میانگین رضایت کاربران</span></article><article class="metric-card"><strong>۹۸٪</strong><span>نصب موفق در اولین تلاش</span></article></div>
+      </div>
+    </section>
+
+    <section class="section compact" id="support"><div class="container"><div class="cta">
+      <h2>برای انتخاب نرم‌افزار مطمئن نیستید؟</h2><p>ایمیل خود را وارد کنید تا مشاوره و پیشنهاد مناسب کسب‌وکارتان را دریافت کنید.</p>
+      <form id="newsletter"><input type="email" required placeholder="ایمیل شما"><button class="primary-btn">درخواست مشاوره</button></form>
+    </div></div></section>
+  </main>
+
+  <footer class="footer"><div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand"><a class="brand" href="#top"><span class="logo-slot"></span><span class="brand-name">نوایو<small>NOVAIO SOFTWARE</small></span></a><p>فروشگاه تخصصی نرم‌افزارهای ویندوزی با دانلود مستقیم، لایسنس معتبر و پشتیبانی نصب.</p></div>
+      <div class="footer-col"><h4>فروشگاه</h4><a href="#products">همه محصولات</a><a href="#featured">محصول ویژه</a><a href="#">تخفیف‌ها</a><a href="#">نسخه آزمایشی</a></div>
+      <div class="footer-col"><h4>حساب کاربری</h4><a href="dashboard.html">پنل کاربری</a><a href="#" data-cart-open>سبد خرید</a><a href="#" data-login-open>ورود و ثبت‌نام</a><a href="#">پیگیری سفارش</a></div>
+      <div class="footer-col"><h4>پشتیبانی</h4><a href="#support">تماس با ما</a><a href="#">راهنمای نصب</a><a href="#">سوالات متداول</a><a href="#">قوانین و حریم خصوصی</a></div>
+    </div>
+    <div class="footer-bottom"><span>© ۱۴۰۵ NOVAIO — تمامی حقوق محفوظ است.</span><span>طراحی شده برای تجربه سریع، ساده و مطمئن.</span></div>
+  </div></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="drawer" id="cartDrawer">
+    <div class="drawer-head"><h3>سبد خرید</h3><button class="icon-btn" data-close>×</button></div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-total"><div class="cart-total-row"><span>مبلغ نهایی</span><strong id="cartTotal">۰ تومان</strong></div><button class="primary-btn" onclick="alert('این بخش در نسخه متصل به درگاه پرداخت فعال می‌شود.')">ادامه و پرداخت</button></div>
+  </aside>
+
+  <section class="modal" id="productModal">
+    <button class="icon-btn modal-close" data-close>×</button>
+    <div class="product-modal-grid"><div class="modal-visual" id="modalVisual"><div class="modal-icon" id="modalIcon"></div></div><div class="modal-content">
+      <p class="section-kicker">نرم‌افزار ویندوز</p><h2 id="modalTitle"></h2><p id="modalDescription"></p>
+      <div class="specs"><div class="spec"><small>نسخه</small><strong id="modalVersion"></strong></div><div class="spec"><small>سیستم عامل</small><strong id="modalSystem"></strong></div><div class="spec"><small>نوع لایسنس</small><strong id="modalLicense"></strong></div><div class="spec"><small>پشتیبانی</small><strong id="modalSupport"></strong></div></div>
+      <div class="modal-price" id="modalPrice"></div><button class="primary-btn" id="modalAdd" data-add="1">افزودن به سبد خرید</button>
+    </div></div>
+  </section>
+
+  <section class="modal login-modal" id="loginModal"><button class="icon-btn modal-close" data-close>×</button><h2>ورود به نوایو</h2><p>خریدها، لایسنس‌ها و دانلودهای شما همیشه در دسترس‌اند.</p><form id="loginForm"><div class="form-group"><label>شماره موبایل یا ایمیل</label><input class="form-control" required placeholder="مثلاً 0912... یا email@example.com"></div><div class="form-group"><label>رمز عبور</label><input class="form-control" type="password" required placeholder="••••••••"></div><button class="primary-btn">ورود به حساب</button></form></section>
+
+  <section class="search-panel" id="searchPanel"><div class="search-wrap"><div class="search-top"><input id="searchInput" class="search-input" placeholder="جستجوی نرم‌افزار..."><button class="icon-btn" data-search-close>×</button></div><div class="search-results" id="searchResults"></div></div></section>
+  <div class="toast" id="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>

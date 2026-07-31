@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+  <title id="title">NOVAIO logo</title>
+  <desc id="desc">A rounded gradient square with a minimal white N and a small orbit dot.</desc>
+  <defs>
+    <linearGradient id="g" x1="55" y1="45" x2="455" y2="470" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6E5CFF"/>
+      <stop offset=".48" stop-color="#00B8D9"/>
+      <stop offset="1" stop-color="#FF4F9A"/>
+    </linearGradient>
+  </defs>
+  <rect x="22" y="22" width="468" height="468" rx="150" fill="url(#g)"/>
+  <path d="M135 367V145h70l121 145V145h69v222h-69L204 222v145h-69Z" fill="#fff"/>
+  <circle cx="397" cy="137" r="34" fill="#fff" opacity=".9"/>
+</svg>
